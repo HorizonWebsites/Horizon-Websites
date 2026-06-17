@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Horizon Websites</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Horizon Websites — Custom Web Design & Development</title>
+<meta name="description" content="We design and build modern websites for companies ready to make a stronger first impression online." />
+<meta property="og:title" content="Horizon Websites" />
+<meta property="og:description" content="Custom web design and development for forward-thinking companies." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0b1020;
+    --bg-soft: #111933;
+    --card: #161f3d;
+    --card-2: #1c264a;
+    --border: rgba(255,255,255,0.08);
+    --text: #eaeef9;
+    --muted: #9aa3bf;
+    --primary: #f5b042;
+    --primary-2: #f3833a;
+    --primary-fg: #1a1306;
+    --shadow-glow: 0 20px 60px -20px rgba(245,176,66,0.45);
+    --grad-amber: linear-gradient(135deg, #f5b042 0%, #f3833a 100%);
+    --grad-hero: radial-gradient(60% 80% at 20% 10%, rgba(245,176,66,0.18), transparent 60%),
+                 radial-gradient(50% 80% at 90% 90%, rgba(80,120,255,0.18), transparent 60%),
+                 linear-gradient(180deg, #111933 0%, #0b1020 100%);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; line-height: 1.05; margin: 0; }
+  p { margin: 0; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .muted { color: var(--muted); }
+  .eyebrow { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; }
+  .text-gradient {
+    background: var(--grad-amber);
+    -webkit-background-clip: text; background-clip: text;
+    color: transparent;
+  }
+
+  /* Nav */
+  header.nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+    backdrop-filter: blur(10px);
+    background: rgba(11,16,32,0.7);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner { height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .logo { display: flex; align-items: center; gap: 10px; font-family: 'Fraunces', serif; font-size: 18px; }
+  .logo-dot { width: 28px; height: 28px; border-radius: 50%; background: var(--grad-amber); box-shadow: var(--shadow-glow); }
+  .nav-links { display: none; gap: 32px; font-size: 14px; color: var(--muted); }
+  .nav-links a:hover { color: var(--text); }
+  @media (min-width: 768px) { .nav-links { display: flex; } }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 500;
+    cursor: pointer; border: 1px solid transparent; transition: all 0.2s ease;
+  }
+  .btn-primary { background: var(--primary); color: var(--primary-fg); }
+  .btn-primary:hover { opacity: 0.9; }
+  .btn-amber { background: var(--grad-amber); color: var(--primary-fg); box-shadow: var(--shadow-glow); padding: 14px 24px; }
+  .btn-amber:hover { transform: translateY(-1px); }
+  .btn-outline { border-color: var(--border); color: var(--text); padding: 14px 24px; }
+  .btn-outline:hover { background: var(--card); }
+
+  /* Hero */
+  .hero { position: relative; padding: 140px 0 96px; overflow: hidden; background: var(--grad-hero); }
+  .hero-inner { max-width: 900px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px;
+    border: 1px solid var(--border); background: rgba(22,31,61,0.6);
+    font-size: 12px; color: var(--muted); margin-bottom: 28px;
+  }
+  .badge .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); }
+  h1 { font-size: clamp(40px, 7vw, 88px); margin-bottom: 24px; }
+  h1 em { font-style: normal; }
+  .hero p.lead { font-size: clamp(16px, 1.6vw, 20px); color: var(--muted); max-width: 640px; margin-bottom: 36px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  section { padding: 96px 0; border-top: 1px solid var(--border); }
+  .section-head { display: flex; flex-direction: column; gap: 12px; margin-bottom: 56px; }
+  @media (min-width: 768px) {
+    .section-head { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+  }
+  .section-head h2 { font-size: clamp(28px, 4vw, 48px); max-width: 600px; }
+  .section-head p { max-width: 380px; color: var(--muted); }
+
+  /* Services grid */
+  .grid-2 { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 768px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
+  .card {
+    padding: 32px; border-radius: 20px;
+    background: rgba(22,31,61,0.5); border: 1px solid var(--border);
+    transition: background 0.2s ease;
+  }
+  .card:hover { background: var(--card); }
+  .icon-tile {
+    width: 48px; height: 48px; border-radius: 14px;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: var(--grad-amber); color: var(--primary-fg);
+    font-size: 20px; margin-bottom: 20px;
+  }
+  .card h3 { font-size: 24px; margin-bottom: 8px; }
+  .card p { color: var(--muted); }
+
+  /* Mission */
+  .mission { max-width: 900px; margin: 0 auto; }
+  .mission .eyebrow { display: flex; align-items: center; gap: 8px; }
+  .mission h2 { font-size: clamp(28px, 5vw, 56px); margin-bottom: 28px; line-height: 1.1; }
+  .mission p { color: var(--muted); font-size: 18px; max-width: 720px; }
+
+  /* Values */
+  .values { background: rgba(22,31,61,0.3); }
+  .values-grid {
+    display: grid; gap: 1px; background: var(--border);
+    border-radius: 20px; overflow: hidden;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 640px) { .values-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .values-grid { grid-template-columns: repeat(4, 1fr); } }
+  .value { background: var(--bg); padding: 32px; transition: background 0.2s ease; }
+  .value:hover { background: var(--card); }
+  .value .num { font-family: ui-monospace, monospace; font-size: 13px; color: var(--primary); margin-bottom: 20px; }
+  .value h3 { font-size: 22px; margin-bottom: 8px; }
+  .value p { color: var(--muted); font-size: 14px; }
+
+  /* Process */
+  .process-grid {
+    display: grid; gap: 32px;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 640px) { .process-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .process-grid { grid-template-columns: repeat(4, 1fr); } }
+  .step-num {
+    font-family: 'Fraunces', serif; font-size: 48px;
+    background: var(--grad-amber);
+    -webkit-background-clip: text; background-clip: text;
+    color: transparent; margin-bottom: 12px;
+  }
+  .step h3 { font-size: 20px; margin-bottom: 8px; }
+  .step p { color: var(--muted); font-size: 14px; }
+
+  /* Contact */
+  .contact-card {
+    position: relative; border-radius: 28px; overflow: hidden;
+    padding: 56px 32px; border: 1px solid var(--border);
+    background: var(--grad-hero); box-shadow: var(--shadow-glow);
+  }
+  @media (min-width: 768px) { .contact-card { padding: 72px; } }
+  .contact-card h2 { font-size: clamp(28px, 5vw, 56px); margin-bottom: 20px; max-width: 720px; line-height: 1.1; }
+  .contact-card .lead { color: var(--muted); font-size: 18px; max-width: 600px; margin-bottom: 40px; }
+  .contact-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .contact-grid { grid-template-columns: repeat(2, 1fr); } }
+  .contact-item {
+    display: flex; align-items: center; gap: 16px;
+    padding: 24px; border-radius: 18px;
+    background: rgba(22,31,61,0.6); border: 1px solid var(--border);
+    backdrop-filter: blur(6px); transition: background 0.2s ease;
+  }
+  .contact-item:hover { background: var(--card); }
+  .contact-item .label { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+  .contact-item .value { font-size: 17px; font-weight: 500; word-break: break-word; }
+
+  /* Footer */
+  footer {
+    padding: 40px 0; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 14px;
+  }
+  .footer-inner { display: flex; flex-direction: column; gap: 16px; align-items: center; justify-content: space-between; }
+  @media (min-width: 768px) { .footer-inner { flex-direction: row; } }
+  .footer-links { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
+  .footer-links a:hover { color: var(--text); }
+
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="logo"><span class="logo-dot"></span><span>Horizon</span></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#mission">Mission</a>
+      <a href="#values">Values</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary">Start a project ↗</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <div class="badge"><span class="dot"></span> Web design studio · Est. on the horizon of what's next</div>
+    <h1>Websites that move <em class="text-gradient">businesses</em> forward.</h1>
+    <p class="lead">Horizon Websites designs and builds modern, high-performing websites for companies ready to make a stronger first impression online.</p>
+    <div class="cta-row">
+      <a href="#contact" class="btn btn-amber">Start your project ↗</a>
+      <a href="#services" class="btn btn-outline">See what we do</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">What we do</div>
+        <h2>A full studio for the modern web.</h2>
+      </div>
+      <p>From strategy to launch and beyond — we handle every part of bringing your site to life.</p>
+    </div>
+    <div class="grid-2" id="services-grid"></div>
+  </div>
+</section>
+
+<!-- Mission -->
+<section id="mission">
+  <div class="container mission reveal">
+    <div class="eyebrow">🧭 Our Mission</div>
+    <h2>To give every company we work with a website that opens doors — clear, fast, and unmistakably theirs.</h2>
+    <p>We believe the web should work harder for the businesses that depend on it. Our mission is to bridge the gap between great companies and great web experiences — combining thoughtful design, modern engineering, and honest partnership to build sites that earn trust, attract customers, and grow alongside the teams behind them.</p>
+  </div>
+</section>
+
+<!-- Values -->
+<section id="values" class="values">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">Our Values</div>
+        <h2>Four principles that shape every project.</h2>
+      </div>
+    </div>
+    <div class="values-grid" id="values-grid"></div>
+  </div>
+</section>
+
+<!-- Process -->
+<section id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow">How we work</div>
+        <h2>A simple, transparent process.</h2>
+      </div>
+    </div>
+    <div class="process-grid" id="process-grid"></div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container" style="max-width: 1000px;">
+    <div class="contact-card reveal">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Let's build something on the <span class="text-gradient">horizon</span>.</h2>
+      <p class="lead">Tell us about your project. Send a note, or leave us a voicemail — we'll get back to you within one business day.</p>
+      <div class="contact-grid">
+        <a href="tel:+17603301605" class="contact-item">
+          <div class="icon-tile" style="margin-bottom:0;">📞</div>
+          <div>
+            <div class="label">Call or voicemail</div>
+            <div class="value">760-330-1605</div>
+          </div>
+        </a>
+        <a href="mailto:horizon_websites@outlook.com" class="contact-item">
+          <div class="icon-tile" style="margin-bottom:0;">✉️</div>
+          <div>
+            <div class="label">Email us</div>
+            <div class="value">horizon_websites@outlook.com</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="logo"><span class="logo-dot" style="width:20px;height:20px;"></span><span>© <span id="year"></span> Horizon Websites</span></div>
+    <div class="footer-links">
+      <a href="tel:+17603301605">760-330-1605</a>
+      <a href="mailto:horizon_websites@outlook.com">horizon_websites@outlook.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Data
+  const services = [
+    { icon: '🎨', title: 'Brand-Led Design', body: 'Distinctive visual systems that translate your brand into a website people remember.' },
+    { icon: '💻', title: 'Custom Development', body: 'Fast, accessible, modern builds — engineered to grow with your business.' },
+    { icon: '⚡', title: 'Performance & SEO', body: 'Optimized for speed, search, and conversion from the very first paint.' },
+    { icon: '🧩', title: 'Ongoing Care', body: "We don't disappear at launch. Updates, iteration, and support, on tap." },
+  ];
+  const values = [
+    { n: '01', title: 'Craft', body: "Every pixel, line of code, and word is considered. Good enough isn't." },
+    { n: '02', title: 'Clarity', body: 'Plain language, transparent pricing, and a process you can actually follow.' },
+    { n: '03', title: 'Partnership', body: 'We work with you — not at you. Your goals drive every decision we make.' },
+    { n: '04', title: 'Momentum', body: 'We ship. Quickly, thoughtfully, and with a bias toward real outcomes.' },
+  ];
+  const process = [
+    { step: 'Discover', body: 'We learn your business, your audience, and what success looks like.' },
+    { step: 'Design', body: 'We sketch, prototype, and refine — together, in the open.' },
+    { step: 'Build', body: 'Clean code, responsive layouts, and integrations that just work.' },
+    { step: 'Launch', body: 'Polished launch, training, and a roadmap for what\'s next.' },
+  ];
+
+  // Render
+  document.getElementById('services-grid').innerHTML = services.map(s => `
+    <div class="card reveal">
+      <div class="icon-tile">${s.icon}</div>
+      <h3>${s.title}</h3>
+      <p>${s.body}</p>
+    </div>
+  `).join('');
+
+  document.getElementById('values-grid').innerHTML = values.map(v => `
+    <div class="value reveal">
+      <div class="num">${v.n}</div>
+      <h3>${v.title}</h3>
+      <p>${v.body}</p>
+    </div>
+  `).join('');
+
+  document.getElementById('process-grid').innerHTML = process.map((p, i) => `
+    <div class="step reveal">
+      <div class="step-num">0${i + 1}</div>
+      <h3>${p.step}</h3>
+      <p>${p.body}</p>
+    </div>
+  `).join('');
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id.length > 1) {
+        const el = document.querySelector(id);
+        if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      }
+    });
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
